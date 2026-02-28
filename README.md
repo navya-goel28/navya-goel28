@@ -1,4 +1,4 @@
-# Hey there, I’m so glad you’re here!🎓🌸
+# Hey there, I’m so glad you’re here!
 
 Welcome to my little corner of GitHub! 
 I’m a final-year student navigating the exciting (and chaotic) phase of projects, placements, and possibilities.  
@@ -10,7 +10,7 @@ Here’s what you’ll find here:
 🧩 Code experiments, bugs I’ve wrestled with, and lessons learned  
 🚀 Efforts toward becoming industry-ready—one repo at a time     
 
-Let’s connect and build the future together.🙌✨
+Let’s connect and build the future together.✨
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/navya-goel-43b356285)
