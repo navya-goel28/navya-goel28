@@ -1,16 +1,16 @@
-# Hey there, I’m so glad you’re here!
+# Hi, I’m Navya 👋
 
-Welcome to my little corner of GitHub! 
-I’m a final-year student navigating the exciting (and chaotic) phase of projects, placements, and possibilities.  
-This GitHub is my little launchpad—where I apply what I’ve learned, try new things, and build toward what’s next.
-  
-Here’s what you’ll find here:
+Final-year engineering student building my way into the industry.
 
-💻 Academic + personal projects that helped me grow  
-🧩 Code experiments, bugs I’ve wrestled with, and lessons learned  
-🚀 Efforts toward becoming industry-ready—one repo at a time     
+This GitHub is my execution space - where concepts turn into code, and projects turn into proof.
 
-Let’s connect and build the future together.✨
+You’ll find:
+
+- Academic + self-initiated projects
+- Practical experiments
+- Real attempts at solving problems
+
+Learning and building.✨
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/navya-goel-43b356285)
