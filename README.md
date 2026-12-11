@@ -1,15 +1,4 @@
 # Hi, I’m Navya 👋
-
-Final-year engineering student building my way into the industry.
-
-This GitHub is my execution space - where concepts turn into code, and projects turn into proof.
-
-You’ll find:
-
-- Academic + self-initiated projects
-- Practical experiments
-- Real attempts at solving problems
-
 Learning and building.✨
 
 ## 💻 Tech Stack:
